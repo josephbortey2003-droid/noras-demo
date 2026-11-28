@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Nora's Events &amp; Decor | Wedding, Funeral, Birthday &amp; Opening Decor · Accra</title>
+<meta name="description" content="Nora's Events & Decor, Tantra Hill, Accra. Weddings, engagements, funerals, birthdays, dowry wrapping, shop openings and balloon decor across Ghana. 5.0 on Google. Check your date on WhatsApp 024 964 1380.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prata&family=Josefin+Sans:wght@300;400;600;700&display=swap">
+<style>
+/* Nora's Events & Decor (Nov 28 2026). See brief.md. Visitor's first question: "has she done my kind of event, and is she free
+   on my date?" -> hero = her work + her tagline + Check my date; then an occasion switcher that swaps the gallery to her real
+   work for that occasion. Kept simple on purpose. Brand: black/white NORA'S shirt "We Create, You Party", her greenery + gold +
+   white drapes, red/black funeral setups. Prata + Josefin Sans. Photos = her Google Maps photos. */
+:root { --ink: #121110; --ivory: #f8f3ec; --gold: #c39a45; --gold-d: #9a7631; --leaf: #2f4a32; --red: #9e1622; --mute: #6d665d;
+  --serif: "Prata", Georgia, serif; --sans: "Josefin Sans", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); font: 400 18px/1.6 var(--sans); background-color: var(--ivory); overflow-x: clip;
+  /* soft draped-fabric texture */
+  background-image: repeating-linear-gradient(100deg, rgba(195,154,69,.05) 0 2px, transparent 2px 60px), radial-gradient(ellipse at 10% 0%, rgba(47,74,50,.06), transparent 50%); }
+a { color: inherit; }
+.wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+.label { font: 700 12.5px var(--sans); letter-spacing: .26em; text-transform: uppercase; color: var(--gold-d); }
+h2 { font: 400 clamp(32px, 4.4vw, 52px)/1.1 var(--serif); margin: 10px 0 14px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 16px 26px 14px; border-radius: 2px; text-decoration: none; cursor: pointer; border: 0;
+  font: 700 15px var(--sans); letter-spacing: .12em; text-transform: uppercase; background: var(--gold); color: var(--ink); }
+.btn:hover { background: #d8b15a; }
+.btn.ghost { background: transparent; color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.75); }
+.btn.ghost:hover { background: rgba(255,255,255,.12); }
+.btn.dark { background: var(--ink); color: #fff; } .btn.dark:hover { background: #333; }
+
+/* hero: her work, her words, one action */
+.hero { position: relative; min-height: min(92vh, 820px); display: flex; align-items: flex-end; color: #fff; overflow: hidden; }
+.hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,10,9,.82), rgba(10,10,9,.35) 60%, rgba(10,10,9,.15)), linear-gradient(0deg, rgba(10,10,9,.6), transparent 40%); }
+.hero .wrap { position: relative; z-index: 1; padding: 0 0 70px; }
+.top { position: absolute; z-index: 2; left: 0; right: 0; top: 0; }
+.top .wrap { display: flex; justify-content: space-between; align-items: center; height: 76px; }
+.word { font: 400 24px var(--serif); letter-spacing: .14em; color: #fff; text-decoration: none; }
+.word small { display: block; font: 600 10px var(--sans); letter-spacing: .4em; color: #e6d3a7; margin-top: 2px; }
+.top a.call { color: #fff; text-decoration: none; font: 600 15px var(--sans); letter-spacing: .08em; border-bottom: 1px solid var(--gold); }
+.hero .label { color: #e6d3a7; }
+.hero h1 { font: 400 clamp(46px, 7vw, 96px)/1 var(--serif); margin: 12px 0 16px; }
+.hero h1 em { font-style: normal; color: var(--gold); }
+.hero p { font-size: 20px; max-width: 30em; margin: 0 0 26px; color: #efe7da; }
+.hero .btns { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero .stars { margin-top: 22px; font-size: 15px; letter-spacing: .06em; color: #e6d3a7; }
+
+/* occasion switcher */
+.occ { padding: 90px 0 70px; }
+.pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 26px; }
+.pills button { border: 1.5px solid #d9cbb3; background: #fffdf9; color: var(--ink); cursor: pointer; border-radius: 999px; padding: 11px 18px 9px; font: 600 15px var(--sans); letter-spacing: .04em; }
+.pills button.on { background: var(--ink); border-color: var(--ink); color: #fff; }
+.gal { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 250px 250px; gap: 12px; }
+.gal figure { margin: 0; overflow: hidden; border-radius: 3px; position: relative; background: #e9e1d4; }
+.gal figure:first-child { grid-row: span 2; }
+.gal img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s; }
+.gal figure:hover img { transform: scale(1.04); }
+.gal.fade { opacity: 0; transform: translateY(8px); } .gal { transition: opacity .35s, transform .35s; }
+.occ .about { display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center; margin-top: 18px; }
+.occ .about p { margin: 0; color: #3e3a34; max-width: 46em; }
+
+/* services */
+.svc { padding: 80px 0; background-color: var(--ink); color: #fff;
+  background-image: repeating-linear-gradient(90deg, rgba(255,255,255,.035) 0 3px, transparent 3px 46px), radial-gradient(ellipse at 90% 10%, rgba(195,154,69,.22), transparent 45%); }
+.svc .label { color: #e6d3a7; }
+.svc .grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 50px; align-items: start; }
+.list { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 34px; }
+.list li { break-inside: avoid; padding: 12px 0 10px; border-bottom: 1px solid rgba(255,255,255,.14); font-size: 18px; display: flex; gap: 12px; }
+.list li span { font: 400 15px var(--serif); color: var(--gold); min-width: 24px; }
+.svc .shirt { border-radius: 3px; overflow: hidden; position: relative; }
+.svc .shirt img { width: 100%; height: 420px; object-fit: cover; object-position: 50% 30%; display: block; }
+.svc .shirt figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 18px; background: linear-gradient(transparent, rgba(0,0,0,.8)); font: 400 22px var(--serif); }
+
+/* training */
+.train { padding: 80px 0; }
+.train .card { display: grid; grid-template-columns: 1fr 1.2fr; gap: 0; background: #fffdf9; border: 1px solid #e3d6c0; box-shadow: 0 30px 50px -36px rgba(0,0,0,.45); }
+.train .card img { width: 100%; height: 100%; object-fit: cover; display: block; min-height: 340px; }
+.train .body { padding: 34px 36px; background-image: radial-gradient(circle at 100% 0%, rgba(195,154,69,.16), transparent 40%); }
+.train ul { margin: 14px 0 22px; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; }
+.train li { padding-left: 22px; position: relative; } .train li::before { content: "◦"; position: absolute; left: 0; color: var(--gold-d); font-size: 22px; line-height: 1; top: 0; }
+
+/* reviews: one big, two small */
+.rev { padding: 30px 0 90px; }
+.rev .grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 18px; }
+.quote { background: #fffdf9; border-left: 3px solid var(--gold); padding: 22px 24px; }
+.quote.big { grid-row: span 2; font: 400 clamp(22px, 2.6vw, 30px)/1.4 var(--serif); display: flex; flex-direction: column; justify-content: center; padding: 34px; }
+.quote small { display: block; margin-top: 12px; font: 600 12px var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--mute); }
+
+/* check my date */
+.date { padding: 90px 0; background-color: var(--leaf); color: #fff;
+  background-image: radial-gradient(circle at 12% 20%, rgba(255,255,255,.07) 0 60px, transparent 61px), radial-gradient(circle at 88% 80%, rgba(195,154,69,.2) 0 90px, transparent 91px),
+    repeating-radial-gradient(circle at 50% 120%, rgba(255,255,255,.03) 0 2px, transparent 2px 22px); }
+.date .label { color: #e6d3a7; }
+.date .grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 50px; align-items: center; }
+.date p { color: #dfe7dc; }
+.contact { margin-top: 20px; display: grid; gap: 8px; font-size: 17px; }
+.contact a { text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.3); justify-self: start; }
+form.book { background: var(--ivory); color: var(--ink); padding: 30px; border-radius: 3px; display: grid; gap: 14px; box-shadow: 0 30px 60px -30px rgba(0,0,0,.6); }
+form.book label { font: 700 12px var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--gold-d); display: grid; gap: 6px; }
+form.book input, form.book select { font: 400 17px var(--sans); padding: 12px 12px 10px; border: 1px solid #d6c8af; background: #fff; border-radius: 2px; color: var(--ink); width: 100%; }
+form.book .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+foot, .foot { display: block; text-align: center; padding: 30px 20px 40px; font-size: 15px; color: var(--mute); }
+.foot b { font: 400 20px var(--serif); color: var(--ink); display: block; margin-bottom: 6px; letter-spacing: .04em; }
+.fab { position: fixed; right: 16px; bottom: 16px; z-index: 20; display: none; }
+
+@media (max-width: 900px) {
+  .gal { grid-template-columns: 1fr 1fr; grid-template-rows: 260px 160px 160px; } .gal figure:first-child { grid-column: 1 / -1; grid-row: auto; }
+  .svc .grid, .date .grid, .train .card, .rev .grid { grid-template-columns: 1fr; } .quote.big { grid-row: auto; }
+  .occ .about { grid-template-columns: 1fr; }
+  .fab.show { display: inline-flex; }
+}
+@media (max-width: 560px) {
+  .hero .wrap { text-align: center; } .hero p { margin-inline: auto; } .hero .btns { flex-direction: column; } .hero .btn { width: 100%; }
+  .occ h2, .occ .label, .svc h2, .svc .label, .train h2, .date h2, .date .label { text-align: center; }
+  .pills { justify-content: center; }
+  .list { columns: 1; } .train ul { grid-template-columns: 1fr; } form.book .two { grid-template-columns: 1fr; } .train .body { padding: 26px 20px; }
+  .top a.call { font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .gal, .gal img { transition: none; } }
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap"><a class="word" href="#top">NORA'S<small>EVENTS &amp; DECOR</small></a><a class="call" href="tel:+233249641380">024 964 1380</a></div></header>
+
+<section class="hero" id="top">
+  <img src="img/greenwall.jpg" alt="Rattan peacock chairs in front of a greenery wall with lanterns and floral hoops, styled by Nora's Events & Decor">
+  <div class="wrap">
+    <div class="label">Tantra Hill, Accra · across Ghana</div>
+    <h1>We create,<br><em>you party.</em></h1>
+    <p>Weddings, engagements, funerals, birthdays, dowry wrapping and grand openings, decorated with every detail in place.</p>
+    <div class="btns"><a class="btn" href="#date">Check my date</a><a class="btn ghost" href="#work">See our work</a></div>
+    <div class="stars">★★★★★ 5.0 on Google</div>
+  </div>
+</section>
+
+<section class="occ" id="work"><div class="wrap">
+  <div class="label">Our work</div>
+  <h2>What are you planning?</h2>
+  <div class="pills" id="pills">
+    <button class="on" data-k="wed">Weddings &amp; engagements</button>
+    <button data-k="fun">Funerals</button>
+    <button data-k="bday">Birthdays &amp; parties</button>
+    <button data-k="open">Shop openings &amp; corporate</button>
+    <button data-k="dowry">Dowry &amp; gift wrapping</button>
+  </div>
+  <div class="gal" id="gal"></div>
+  <div class="about"><p id="about"></p><a class="btn dark" href="#date" id="aboutBtn">Check my date</a></div>
+</div></section>
+
+<section class="svc"><div class="wrap grid">
+  <div>
+    <div class="label">Everything we do</div>
+    <h2>One call, the whole setup</h2>
+    <ul class="list">
+      <li><span>01</span>Wedding decor</li><li><span>02</span>Engagement decor</li><li><span>03</span>Funeral decor</li><li><span>04</span>Dowry &amp; gift wrapping</li>
+      <li><span>05</span>Bridal room styling</li><li><span>06</span>Floral arrangement</li><li><span>07</span>Balloon art</li><li><span>08</span>Parties &amp; kids' parties</li>
+      <li><span>09</span>Customised backdrops</li><li><span>10</span>Fabric drapes (design)</li><li><span>11</span>Corporate events</li><li><span>12</span>Training</li><li><span>13</span>Rentals</li>
+    </ul>
+  </div>
+  <figure class="shirt" style="margin:0"><img src="img/shirt.jpg" alt="A Nora's Events & Decor team member in the black NORA'S 'We Create, You Party' shirt holding a white rose bouquet" loading="lazy"><figcaption>"We Create, You Party"</figcaption></figure>
+</div></section>
+
+<section class="train"><div class="wrap">
+  <div class="card">
+    <img src="img/training.jpg" alt="Nora's 3-day balloon decor training flyer with balloon arches and a cake table" loading="lazy">
+    <div class="body">
+      <div class="label">Learn with Nora</div>
+      <h2>3-day balloon decor training</h2>
+      <p style="margin:0;color:#3e3a34">Learn the setups clients pay for, hands-on with Nora.</p>
+      <ul><li>Bridal room styling</li><li>Balloon backdrop</li><li>Balloon arch</li><li>Balloon wall</li></ul>
+      <a class="btn" href="https://wa.me/233249641380?text=Hello%20Nora!%20When%20is%20the%20next%203-day%20balloon%20decor%20training%2C%20and%20how%20much%20is%20it%3F" target="_blank" rel="noopener">Ask about the next class</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="rev"><div class="wrap">
+  <div class="label">What clients say</div>
+  <h2 style="margin-bottom:22px">5.0 on Google</h2>
+  <div class="grid">
+    <div class="quote big">"I am 100% satisfied and highly recommend them. The service was impeccable"<small>Google review · 6 months ago</small></div>
+    <div class="quote">"A class of touch......I really loved your decor"<small>Google review</small></div>
+    <div class="quote">"They offer very professional services."<small>Google review</small></div>
+  </div>
+</div></section>
+
+<section class="date" id="date"><div class="wrap grid">
+  <div>
+    <div class="label">Bookings open</div>
+    <h2>Check my date</h2>
+    <p>Tell us the occasion, the date and where it is. Nora will reply on WhatsApp with availability and ideas for your setup.</p>
+    <div class="contact">
+      <a href="tel:+233249641380">Call 024 964 1380</a>
+      <a href="https://wa.me/233249641380" target="_blank" rel="noopener">WhatsApp 024 964 1380</a>
+      <a href="https://www.instagram.com/noras_decor/" target="_blank" rel="noopener">Instagram @noras_decor</a>
+      <span style="color:#dfe7dc">Tantra Hill, Accra · we travel across Ghana</span>
+    </div>
+  </div>
+  <form class="book" id="book">
+    <label>Occasion<select id="o"><option>Wedding</option><option>Engagement</option><option>Funeral</option><option>Birthday / party</option><option>Shop opening</option><option>Corporate event</option><option>Dowry / gift wrapping</option><option>Bridal room styling</option></select></label>
+    <div class="two"><label>Date<input type="date" id="d"></label><label>Guests (about)<input id="g" inputmode="numeric" placeholder="e.g. 150"></label></div>
+    <label>Venue / area<input id="v" placeholder="e.g. East Legon, church hall"></label>
+    <label>Your name<input id="n" placeholder="Your name"></label>
+    <button class="btn dark" type="submit">Send on WhatsApp</button>
+  </form>
+</div></section>
+
+<div class="foot"><b>Every detail matters</b>© Nora's Events &amp; Decor · Tantra Hill, Accra · 024 964 1380</div>
+<a class="btn fab" id="fab" href="#date">Check my date</a>
+
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const G = {
+    wed: { p: [['wedding','Outdoor wedding reception tables with white linens'],['engagement','Engagement setup with blue and gold drapes'],['chairs','White chairs before a greenery and floral wall'],['stage','Draped stage with greenery runner'],['greenwall','Rattan chairs and greenery wall']],
+      t: 'Weddings and engagements: reception tables, couple seats, greenery walls, stage drapes and bridal room styling.', o: 'Wedding' },
+    fun: { p: [['funeral','Funeral setup with red carpet, framed portrait and red roses'],['drape','Red and black fabric drapes for a funeral'],['photoboard','Memorial photo board'],['tent','Draped tent with chairs and white curtains'],['stage','Draped canopy']],
+      t: 'Funerals and final rites: red-and-black drapes, red carpet, portrait stands, photo boards and canopy styling, done with dignity.', o: 'Funeral' },
+    bday: { p: [['birthday','Birthday table with a floral hoop backdrop'],['backdrop','Outdoor backdrop with orange and white balloons'],['arch','Blue and yellow balloon arch'],['balloongift','Personalised birthday balloon gift'],['chairs','Party seating with greenery wall']],
+      t: 'Birthdays and kids\' parties: balloon arches, backdrops, table styling and personalised balloon gifts.', o: 'Birthday / party' },
+    open: { p: [['backdrop','Event backdrop with balloons'],['arch','Balloon arch at an entrance'],['tent','Draped canopy for an event'],['stage','Stage draping'],['birthday','Styled table']],
+      t: 'Shop openings and corporate events: balloon installations, backdrops and canopies. Recent openings include De-links Hair (Mile 7), Danny Gee Royal Ventures and Stylesavi.', o: 'Shop opening' },
+    dowry: { p: [['dowry','Suitcases wrapped with gold tulle and fabric roses for a dowry'],['dowry2','Wrapped dowry suitcases and gift baskets'],['balloongift','Balloon gift with flowers'],['engagement','Engagement setup'],['wedding','Reception tables']],
+      t: 'Dowry and gift wrapping: suitcases, baskets and gifts wrapped to match your colours.', o: 'Dowry / gift wrapping' } };
+  let cur = 'wed';
+  function show(k) {
+    cur = k; const g = $('gal'); g.classList.add('fade');
+    setTimeout(() => {
+      g.innerHTML = G[k].p.map(([f, a], i) => `<figure><img src="img/${f}.jpg" alt="${a}" ${i ? 'loading="lazy"' : ''}></figure>`).join('');
+      $('about').textContent = G[k].t; g.classList.remove('fade');
+    }, 180);
+    $('pills').querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.k === k));
+  }
+  $('pills').addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(b.dataset.k); });
+  $('aboutBtn').addEventListener('click', () => { $('o').value = G[cur].o; });
+  show('wed');
+  $('book').addEventListener('submit', e => {
+    e.preventDefault();
+    const d = $('d').value ? new Date($('d').value + 'T00:00').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) : 'not fixed yet';
+    const t = `Hello Nora! Are you available?\nOccasion: ${$('o').value}\nDate: ${d}\nGuests: ${$('g').value || '—'}\nVenue: ${$('v').value || '—'}\nName: ${$('n').value || '—'}`;
+    window.open('https://wa.me/233249641380?text=' + encodeURIComponent(t), '_blank');
+  });
+  // floating "check my date" on phones once the hero is gone
+  const fab = $('fab'), hero = document.querySelector('.hero'), date = $('date');
+  if ('IntersectionObserver' in window) {
+    let heroOut = false, dateIn = false; const upd = () => fab.classList.toggle('show', heroOut && !dateIn);
+    new IntersectionObserver(es => { heroOut = !es[0].isIntersecting; upd(); }).observe(hero);
+    new IntersectionObserver(es => { dateIn = es[0].isIntersecting; upd(); }).observe(date);
+  }
+})();
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/noras-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
